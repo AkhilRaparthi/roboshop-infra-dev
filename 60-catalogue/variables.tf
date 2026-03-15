@@ -7,11 +7,11 @@ variable "environment" {
 }
 
 variable "zone_id" {
-    default = "Z05013202FKF0ZL12WAOP"
+    default = "Z08574073A6CKORTZ4GPT"
 }
 
 variable "domain_name" {
-    default = "daws88s.online"
+    default = "akraparthi.online"
 }
 
 variable "app_version" {

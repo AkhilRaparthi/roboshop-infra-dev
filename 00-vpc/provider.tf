@@ -8,7 +8,7 @@ terraform {
 
   backend "s3" {
     bucket  = "devops-state-file" # Replace with your unique bucket name
-    key     = "roboshop-dev-vpc"
+    key     = "vpc/roboshop-dev-vpc"
     region  = "us-east-1"
     encrypt = true
     use_lockfile   = true
